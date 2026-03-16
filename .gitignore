@@ -1,0 +1,4 @@
+devcli
+*.exe
+*.test
+coverage.out
